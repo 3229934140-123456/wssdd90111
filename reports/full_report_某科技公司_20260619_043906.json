@@ -1,0 +1,2388 @@
+{
+  "monitor_target": "某科技公司",
+  "target_type": "enterprise",
+  "report_time": "2026-06-19 04:39:06",
+  "baseline_period": {
+    "start": "2026-06-19 16:00:00",
+    "end": "2026-06-19 22:00:00"
+  },
+  "monitor_period": {
+    "start": "2026-06-19 22:00:00",
+    "end": "2026-06-20 06:00:00"
+  },
+  "anomalies": [
+    {
+      "keyword": "某科技公司",
+      "anomaly_type": "sudden_top10",
+      "anomaly_type_desc": "夜间突入前十",
+      "detected_time": "2026-06-20 04:00:00",
+      "first_seen_time": "2026-06-20 04:00:00",
+      "peak_rank": 1,
+      "rank_change": 50,
+      "stay_duration_minutes": 0,
+      "avg_sentiment": "negative",
+      "avg_sentiment_score": -0.53,
+      "risk_level": "high",
+      "risk_level_desc": "高风险",
+      "related_keywords": [
+        "某司",
+        "某科技"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-19 22:00:00",
+      "first_seen_time": "2026-06-19 22:00:00",
+      "peak_rank": 3,
+      "rank_change": 0,
+      "stay_duration_minutes": 60,
+      "avg_sentiment": "negative",
+      "avg_sentiment_score": -0.34,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司人事变动",
+        "某科技公司发布新品",
+        "某科技公司最新消息",
+        "某科技公司财报超预期",
+        "某科技最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司发布新品",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-19 22:00:00",
+      "first_seen_time": "2026-06-19 22:00:00",
+      "peak_rank": 2,
+      "rank_change": 0,
+      "stay_duration_minutes": 480,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.12,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技",
+        "某科技公司人事变动",
+        "某科技公司最新消息",
+        "某科技公司财报超预期",
+        "某科技最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司财报超预期",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-19 22:00:00",
+      "first_seen_time": "2026-06-19 22:00:00",
+      "peak_rank": 1,
+      "rank_change": 0,
+      "stay_duration_minutes": 360,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.04,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技",
+        "某科技公司人事变动",
+        "某科技公司发布新品",
+        "某科技公司最新消息",
+        "某科技最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司人事变动",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-19 22:30:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 3,
+      "rank_change": 0,
+      "stay_duration_minutes": 450,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.04,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技",
+        "某科技公司发布新品",
+        "某科技公司最新消息",
+        "某科技公司财报超预期",
+        "某科技最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司最新消息",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-19 22:30:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 6,
+      "rank_change": 0,
+      "stay_duration_minutes": 360,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.07,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技",
+        "某科技公司人事变动",
+        "某科技公司发布新品",
+        "某科技公司财报超预期",
+        "某科技最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技最新消息",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-19 22:30:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 7,
+      "rank_change": 0,
+      "stay_duration_minutes": 390,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.09,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技",
+        "某科技公司人事变动",
+        "某科技公司发布新品",
+        "某科技公司最新消息",
+        "某科技公司财报超预期"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-19 23:00:00",
+      "first_seen_time": "2026-06-19 22:00:00",
+      "peak_rank": 3,
+      "rank_change": 0,
+      "stay_duration_minutes": 60,
+      "avg_sentiment": "negative",
+      "avg_sentiment_score": -0.34,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某司",
+        "某科技公司人事变动",
+        "某科技公司最新消息",
+        "某科技最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技最新消息",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-19 23:00:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 7,
+      "rank_change": 0,
+      "stay_duration_minutes": 390,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.09,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某司",
+        "某科技",
+        "某科技公司人事变动",
+        "某科技公司最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某司",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-19 23:30:00",
+      "first_seen_time": "2026-06-19 23:30:00",
+      "peak_rank": 11,
+      "rank_change": 0,
+      "stay_duration_minutes": 240,
+      "avg_sentiment": "negative",
+      "avg_sentiment_score": -0.7,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技",
+        "某科技公司人事变动",
+        "某科技公司最新消息",
+        "某科技最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司人事变动",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-19 23:30:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 3,
+      "rank_change": 0,
+      "stay_duration_minutes": 450,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.04,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某司",
+        "某科技",
+        "某科技公司最新消息",
+        "某科技最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司最新消息",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-19 23:30:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 6,
+      "rank_change": 0,
+      "stay_duration_minutes": 360,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.07,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某司",
+        "某科技",
+        "某科技公司人事变动",
+        "某科技最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司人事变动",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 00:00:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 3,
+      "rank_change": 0,
+      "stay_duration_minutes": 450,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.04,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某司",
+        "某科技公司发布新品",
+        "某科技公司最新消息",
+        "某科技公司财报超预期"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司发布新品",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 00:00:00",
+      "first_seen_time": "2026-06-19 22:00:00",
+      "peak_rank": 2,
+      "rank_change": 0,
+      "stay_duration_minutes": 480,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.12,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某司",
+        "某科技公司人事变动",
+        "某科技公司最新消息",
+        "某科技公司财报超预期"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某司",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 00:30:00",
+      "first_seen_time": "2026-06-19 23:30:00",
+      "peak_rank": 11,
+      "rank_change": 0,
+      "stay_duration_minutes": 240,
+      "avg_sentiment": "negative",
+      "avg_sentiment_score": -0.7,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司人事变动",
+        "某科技公司发布新品",
+        "某科技公司最新消息",
+        "某科技公司财报超预期"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司最新消息",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 00:30:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 6,
+      "rank_change": 0,
+      "stay_duration_minutes": 360,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.07,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某司",
+        "某科技公司人事变动",
+        "某科技公司发布新品",
+        "某科技公司财报超预期"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司财报超预期",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 00:30:00",
+      "first_seen_time": "2026-06-19 22:00:00",
+      "peak_rank": 1,
+      "rank_change": 0,
+      "stay_duration_minutes": 360,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.04,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某司",
+        "某科技公司人事变动",
+        "某科技公司发布新品",
+        "某科技公司最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司人事变动",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 01:00:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 3,
+      "rank_change": 0,
+      "stay_duration_minutes": 450,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.04,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司发布新品",
+        "某科技公司最新消息",
+        "某科技公司财报超预期"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司最新消息",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 01:00:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 6,
+      "rank_change": 0,
+      "stay_duration_minutes": 360,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.07,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司人事变动",
+        "某科技公司发布新品",
+        "某科技公司财报超预期"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司财报超预期",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 01:00:00",
+      "first_seen_time": "2026-06-19 22:00:00",
+      "peak_rank": 1,
+      "rank_change": 0,
+      "stay_duration_minutes": 360,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.04,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司人事变动",
+        "某科技公司发布新品",
+        "某科技公司最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司发布新品",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 01:30:00",
+      "first_seen_time": "2026-06-19 22:00:00",
+      "peak_rank": 2,
+      "rank_change": 0,
+      "stay_duration_minutes": 480,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.12,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司人事变动",
+        "某科技公司最新消息",
+        "某科技公司财报超预期"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司最新消息",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 03:00:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 6,
+      "rank_change": 0,
+      "stay_duration_minutes": 360,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.07,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某司",
+        "某科技公司人事变动",
+        "某科技最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技最新消息",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 03:00:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 7,
+      "rank_change": 0,
+      "stay_duration_minutes": 390,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.09,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某司",
+        "某科技公司人事变动",
+        "某科技公司最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某司",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 03:30:00",
+      "first_seen_time": "2026-06-19 23:30:00",
+      "peak_rank": 11,
+      "rank_change": 0,
+      "stay_duration_minutes": 240,
+      "avg_sentiment": "negative",
+      "avg_sentiment_score": -0.7,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司人事变动",
+        "某科技公司最新消息",
+        "某科技最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司人事变动",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 03:30:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 3,
+      "rank_change": 0,
+      "stay_duration_minutes": 450,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.04,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某司",
+        "某科技公司最新消息",
+        "某科技最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 04:00:00",
+      "first_seen_time": "2026-06-20 04:00:00",
+      "peak_rank": 1,
+      "rank_change": 0,
+      "stay_duration_minutes": 0,
+      "avg_sentiment": "negative",
+      "avg_sentiment_score": -0.53,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司人事变动",
+        "某科技公司最新消息",
+        "某科技公司财报超预期",
+        "某集团"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司财报超预期",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 04:00:00",
+      "first_seen_time": "2026-06-19 22:00:00",
+      "peak_rank": 1,
+      "rank_change": 0,
+      "stay_duration_minutes": 360,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.04,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司",
+        "某科技公司人事变动",
+        "某科技公司最新消息",
+        "某集团"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司人事变动",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 04:30:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 3,
+      "rank_change": 0,
+      "stay_duration_minutes": 450,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.04,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司",
+        "某科技公司最新消息",
+        "某科技公司财报超预期",
+        "某集团"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司最新消息",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 04:30:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 6,
+      "rank_change": 0,
+      "stay_duration_minutes": 360,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.07,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司",
+        "某科技公司人事变动",
+        "某科技公司财报超预期",
+        "某集团"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某集团",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 04:30:00",
+      "first_seen_time": "2026-06-20 04:30:00",
+      "peak_rank": 14,
+      "rank_change": 0,
+      "stay_duration_minutes": 0,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.2,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司",
+        "某科技公司人事变动",
+        "某科技公司最新消息",
+        "某科技公司财报超预期"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司人事变动",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 05:00:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 3,
+      "rank_change": 0,
+      "stay_duration_minutes": 450,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.04,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司发布新品",
+        "某科技最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技最新消息",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 05:00:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 7,
+      "rank_change": 0,
+      "stay_duration_minutes": 390,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.09,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司人事变动",
+        "某科技公司发布新品"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司发布新品",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 05:30:00",
+      "first_seen_time": "2026-06-19 22:00:00",
+      "peak_rank": 2,
+      "rank_change": 0,
+      "stay_duration_minutes": 480,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.12,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司人事变动",
+        "某科技最新消息"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司人事变动",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 06:00:00",
+      "first_seen_time": "2026-06-19 22:30:00",
+      "peak_rank": 3,
+      "rank_change": 0,
+      "stay_duration_minutes": 450,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.04,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司发布新品"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    },
+    {
+      "keyword": "某科技公司发布新品",
+      "anomaly_type": "synonym_dispersion",
+      "anomaly_type_desc": "同义话题分散上榜",
+      "detected_time": "2026-06-20 06:00:00",
+      "first_seen_time": "2026-06-19 22:00:00",
+      "peak_rank": 2,
+      "rank_change": 0,
+      "stay_duration_minutes": 480,
+      "avg_sentiment": "neutral",
+      "avg_sentiment_score": -0.12,
+      "risk_level": "medium",
+      "risk_level_desc": "中风险",
+      "related_keywords": [
+        "某科技公司人事变动"
+      ],
+      "manual_note": null,
+      "monitor_target_match": true
+    }
+  ],
+  "assessments": [
+    {
+      "event": {
+        "keyword": "某科技公司",
+        "anomaly_type": "sudden_top10",
+        "anomaly_type_desc": "夜间突入前十",
+        "detected_time": "2026-06-20 04:00:00",
+        "first_seen_time": "2026-06-20 04:00:00",
+        "peak_rank": 1,
+        "rank_change": 50,
+        "stay_duration_minutes": 0,
+        "avg_sentiment": "negative",
+        "avg_sentiment_score": -0.53,
+        "risk_level": "high",
+        "risk_level_desc": "高风险",
+        "related_keywords": [
+          "某司",
+          "某科技"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "+50位",
+          "description": "排名飙升超30位，极可能存在异常流量或突发舆情",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "0分钟",
+          "description": "停留不足30分钟，可能为瞬时流量",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "负面为主 (-0.53)",
+          "description": "舆论偏负面，存在一定比例的批评和质疑",
+          "weight": 3
+        }
+      ],
+      "summary": "【高风险】「某科技公司」于04:00夜间突入热搜第1位，负面为主，需关注是否为突发舆情事件。",
+      "suggested_action": "立即启动舆情应急响应，追踪负面溯源，评估危机影响范围，准备回应口径。"
+    },
+    {
+      "event": {
+        "keyword": "某科技",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-19 22:00:00",
+        "first_seen_time": "2026-06-19 22:00:00",
+        "peak_rank": 3,
+        "rank_change": 0,
+        "stay_duration_minutes": 60,
+        "avg_sentiment": "negative",
+        "avg_sentiment_score": -0.34,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司人事变动",
+          "某科技公司发布新品",
+          "某科技公司最新消息",
+          "某科技公司财报超预期",
+          "某科技最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "60分钟",
+          "description": "停留1-2小时，有一定讨论度",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "负面为主 (-0.34)",
+          "description": "舆论偏负面，存在一定比例的批评和质疑",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技」与「某科技公司人事变动、某科技公司发布新品、某科技公司最新消息、某科技公司财报超预期、某科技最新消息」同时在榜，负面为主，可能存在分散热度规避监测的情况。",
+      "suggested_action": "纳入重点观察名单，每30分钟刷新一次热度和舆情走向，准备应对预案。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司发布新品",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-19 22:00:00",
+        "first_seen_time": "2026-06-19 22:00:00",
+        "peak_rank": 2,
+        "rank_change": 0,
+        "stay_duration_minutes": 480,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.12,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技",
+          "某科技公司人事变动",
+          "某科技公司最新消息",
+          "某科技公司财报超预期",
+          "某科技最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "480分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.12)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司发布新品」与「某科技、某科技公司人事变动、某科技公司最新消息、某科技公司财报超预期、某科技最新消息」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司财报超预期",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-19 22:00:00",
+        "first_seen_time": "2026-06-19 22:00:00",
+        "peak_rank": 1,
+        "rank_change": 0,
+        "stay_duration_minutes": 360,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.04,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技",
+          "某科技公司人事变动",
+          "某科技公司发布新品",
+          "某科技公司最新消息",
+          "某科技最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "360分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.04)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司财报超预期」与「某科技、某科技公司人事变动、某科技公司发布新品、某科技公司最新消息、某科技最新消息」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司人事变动",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-19 22:30:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 3,
+        "rank_change": 0,
+        "stay_duration_minutes": 450,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.04,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技",
+          "某科技公司发布新品",
+          "某科技公司最新消息",
+          "某科技公司财报超预期",
+          "某科技最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "450分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.04)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司人事变动」与「某科技、某科技公司发布新品、某科技公司最新消息、某科技公司财报超预期、某科技最新消息」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司最新消息",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-19 22:30:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 6,
+        "rank_change": 0,
+        "stay_duration_minutes": 360,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.07,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技",
+          "某科技公司人事变动",
+          "某科技公司发布新品",
+          "某科技公司财报超预期",
+          "某科技最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "360分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.07)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司最新消息」与「某科技、某科技公司人事变动、某科技公司发布新品、某科技公司财报超预期、某科技最新消息」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技最新消息",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-19 22:30:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 7,
+        "rank_change": 0,
+        "stay_duration_minutes": 390,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.09,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技",
+          "某科技公司人事变动",
+          "某科技公司发布新品",
+          "某科技公司最新消息",
+          "某科技公司财报超预期"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "390分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.09)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技最新消息」与「某科技、某科技公司人事变动、某科技公司发布新品、某科技公司最新消息、某科技公司财报超预期」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-19 23:00:00",
+        "first_seen_time": "2026-06-19 22:00:00",
+        "peak_rank": 3,
+        "rank_change": 0,
+        "stay_duration_minutes": 60,
+        "avg_sentiment": "negative",
+        "avg_sentiment_score": -0.34,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某司",
+          "某科技公司人事变动",
+          "某科技公司最新消息",
+          "某科技最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "60分钟",
+          "description": "停留1-2小时，有一定讨论度",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "负面为主 (-0.34)",
+          "description": "舆论偏负面，存在一定比例的批评和质疑",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技」与「某司、某科技公司人事变动、某科技公司最新消息、某科技最新消息」同时在榜，负面为主，可能存在分散热度规避监测的情况。",
+      "suggested_action": "纳入重点观察名单，每30分钟刷新一次热度和舆情走向，准备应对预案。"
+    },
+    {
+      "event": {
+        "keyword": "某科技最新消息",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-19 23:00:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 7,
+        "rank_change": 0,
+        "stay_duration_minutes": 390,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.09,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某司",
+          "某科技",
+          "某科技公司人事变动",
+          "某科技公司最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "390分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.09)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技最新消息」与「某司、某科技、某科技公司人事变动、某科技公司最新消息」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某司",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-19 23:30:00",
+        "first_seen_time": "2026-06-19 23:30:00",
+        "peak_rank": 11,
+        "rank_change": 0,
+        "stay_duration_minutes": 240,
+        "avg_sentiment": "negative",
+        "avg_sentiment_score": -0.7,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技",
+          "某科技公司人事变动",
+          "某科技公司最新消息",
+          "某科技最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "240分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "负面为主 (-0.70)",
+          "description": "舆论高度负面，批评声浪占绝对主导",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某司」与「某科技、某科技公司人事变动、某科技公司最新消息、某科技最新消息」同时在榜，负面为主，可能存在分散热度规避监测的情况。",
+      "suggested_action": "纳入重点观察名单，每30分钟刷新一次热度和舆情走向，准备应对预案。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司人事变动",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-19 23:30:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 3,
+        "rank_change": 0,
+        "stay_duration_minutes": 450,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.04,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某司",
+          "某科技",
+          "某科技公司最新消息",
+          "某科技最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "450分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.04)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司人事变动」与「某司、某科技、某科技公司最新消息、某科技最新消息」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司最新消息",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-19 23:30:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 6,
+        "rank_change": 0,
+        "stay_duration_minutes": 360,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.07,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某司",
+          "某科技",
+          "某科技公司人事变动",
+          "某科技最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "360分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.07)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司最新消息」与「某司、某科技、某科技公司人事变动、某科技最新消息」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司人事变动",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 00:00:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 3,
+        "rank_change": 0,
+        "stay_duration_minutes": 450,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.04,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某司",
+          "某科技公司发布新品",
+          "某科技公司最新消息",
+          "某科技公司财报超预期"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "450分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.04)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司人事变动」与「某司、某科技公司发布新品、某科技公司最新消息、某科技公司财报超预期」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司发布新品",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 00:00:00",
+        "first_seen_time": "2026-06-19 22:00:00",
+        "peak_rank": 2,
+        "rank_change": 0,
+        "stay_duration_minutes": 480,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.12,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某司",
+          "某科技公司人事变动",
+          "某科技公司最新消息",
+          "某科技公司财报超预期"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "480分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.12)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司发布新品」与「某司、某科技公司人事变动、某科技公司最新消息、某科技公司财报超预期」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某司",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 00:30:00",
+        "first_seen_time": "2026-06-19 23:30:00",
+        "peak_rank": 11,
+        "rank_change": 0,
+        "stay_duration_minutes": 240,
+        "avg_sentiment": "negative",
+        "avg_sentiment_score": -0.7,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司人事变动",
+          "某科技公司发布新品",
+          "某科技公司最新消息",
+          "某科技公司财报超预期"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "240分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "负面为主 (-0.70)",
+          "description": "舆论高度负面，批评声浪占绝对主导",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某司」与「某科技公司人事变动、某科技公司发布新品、某科技公司最新消息、某科技公司财报超预期」同时在榜，负面为主，可能存在分散热度规避监测的情况。",
+      "suggested_action": "纳入重点观察名单，每30分钟刷新一次热度和舆情走向，准备应对预案。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司最新消息",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 00:30:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 6,
+        "rank_change": 0,
+        "stay_duration_minutes": 360,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.07,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某司",
+          "某科技公司人事变动",
+          "某科技公司发布新品",
+          "某科技公司财报超预期"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "360分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.07)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司最新消息」与「某司、某科技公司人事变动、某科技公司发布新品、某科技公司财报超预期」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司财报超预期",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 00:30:00",
+        "first_seen_time": "2026-06-19 22:00:00",
+        "peak_rank": 1,
+        "rank_change": 0,
+        "stay_duration_minutes": 360,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.04,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某司",
+          "某科技公司人事变动",
+          "某科技公司发布新品",
+          "某科技公司最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "360分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.04)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司财报超预期」与「某司、某科技公司人事变动、某科技公司发布新品、某科技公司最新消息」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司人事变动",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 01:00:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 3,
+        "rank_change": 0,
+        "stay_duration_minutes": 450,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.04,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司发布新品",
+          "某科技公司最新消息",
+          "某科技公司财报超预期"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "450分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.04)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司人事变动」与「某科技公司发布新品、某科技公司最新消息、某科技公司财报超预期」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司最新消息",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 01:00:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 6,
+        "rank_change": 0,
+        "stay_duration_minutes": 360,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.07,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司人事变动",
+          "某科技公司发布新品",
+          "某科技公司财报超预期"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "360分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.07)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司最新消息」与「某科技公司人事变动、某科技公司发布新品、某科技公司财报超预期」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司财报超预期",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 01:00:00",
+        "first_seen_time": "2026-06-19 22:00:00",
+        "peak_rank": 1,
+        "rank_change": 0,
+        "stay_duration_minutes": 360,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.04,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司人事变动",
+          "某科技公司发布新品",
+          "某科技公司最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "360分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.04)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司财报超预期」与「某科技公司人事变动、某科技公司发布新品、某科技公司最新消息」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司发布新品",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 01:30:00",
+        "first_seen_time": "2026-06-19 22:00:00",
+        "peak_rank": 2,
+        "rank_change": 0,
+        "stay_duration_minutes": 480,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.12,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司人事变动",
+          "某科技公司最新消息",
+          "某科技公司财报超预期"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "480分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.12)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司发布新品」与「某科技公司人事变动、某科技公司最新消息、某科技公司财报超预期」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司最新消息",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 03:00:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 6,
+        "rank_change": 0,
+        "stay_duration_minutes": 360,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.07,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某司",
+          "某科技公司人事变动",
+          "某科技最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "360分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.07)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司最新消息」与「某司、某科技公司人事变动、某科技最新消息」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技最新消息",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 03:00:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 7,
+        "rank_change": 0,
+        "stay_duration_minutes": 390,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.09,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某司",
+          "某科技公司人事变动",
+          "某科技公司最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "390分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.09)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技最新消息」与「某司、某科技公司人事变动、某科技公司最新消息」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某司",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 03:30:00",
+        "first_seen_time": "2026-06-19 23:30:00",
+        "peak_rank": 11,
+        "rank_change": 0,
+        "stay_duration_minutes": 240,
+        "avg_sentiment": "negative",
+        "avg_sentiment_score": -0.7,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司人事变动",
+          "某科技公司最新消息",
+          "某科技最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "240分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "负面为主 (-0.70)",
+          "description": "舆论高度负面，批评声浪占绝对主导",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某司」与「某科技公司人事变动、某科技公司最新消息、某科技最新消息」同时在榜，负面为主，可能存在分散热度规避监测的情况。",
+      "suggested_action": "纳入重点观察名单，每30分钟刷新一次热度和舆情走向，准备应对预案。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司人事变动",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 03:30:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 3,
+        "rank_change": 0,
+        "stay_duration_minutes": 450,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.04,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某司",
+          "某科技公司最新消息",
+          "某科技最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "450分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.04)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司人事变动」与「某司、某科技公司最新消息、某科技最新消息」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 04:00:00",
+        "first_seen_time": "2026-06-20 04:00:00",
+        "peak_rank": 1,
+        "rank_change": 0,
+        "stay_duration_minutes": 0,
+        "avg_sentiment": "negative",
+        "avg_sentiment_score": -0.53,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司人事变动",
+          "某科技公司最新消息",
+          "某科技公司财报超预期",
+          "某集团"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "0分钟",
+          "description": "停留不足30分钟，可能为瞬时流量",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "负面为主 (-0.53)",
+          "description": "舆论偏负面，存在一定比例的批评和质疑",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司」与「某科技公司人事变动、某科技公司最新消息、某科技公司财报超预期、某集团」同时在榜，负面为主，可能存在分散热度规避监测的情况。",
+      "suggested_action": "纳入重点观察名单，每30分钟刷新一次热度和舆情走向，准备应对预案。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司财报超预期",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 04:00:00",
+        "first_seen_time": "2026-06-19 22:00:00",
+        "peak_rank": 1,
+        "rank_change": 0,
+        "stay_duration_minutes": 360,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.04,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司",
+          "某科技公司人事变动",
+          "某科技公司最新消息",
+          "某集团"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "360分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.04)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司财报超预期」与「某科技公司、某科技公司人事变动、某科技公司最新消息、某集团」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司人事变动",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 04:30:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 3,
+        "rank_change": 0,
+        "stay_duration_minutes": 450,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.04,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司",
+          "某科技公司最新消息",
+          "某科技公司财报超预期",
+          "某集团"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "450分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.04)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司人事变动」与「某科技公司、某科技公司最新消息、某科技公司财报超预期、某集团」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司最新消息",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 04:30:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 6,
+        "rank_change": 0,
+        "stay_duration_minutes": 360,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.07,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司",
+          "某科技公司人事变动",
+          "某科技公司财报超预期",
+          "某集团"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "360分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.07)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司最新消息」与「某科技公司、某科技公司人事变动、某科技公司财报超预期、某集团」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某集团",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 04:30:00",
+        "first_seen_time": "2026-06-20 04:30:00",
+        "peak_rank": 14,
+        "rank_change": 0,
+        "stay_duration_minutes": 0,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.2,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司",
+          "某科技公司人事变动",
+          "某科技公司最新消息",
+          "某科技公司财报超预期"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "0分钟",
+          "description": "停留不足30分钟，可能为瞬时流量",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.20)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某集团」与「某科技公司、某科技公司人事变动、某科技公司最新消息、某科技公司财报超预期」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司人事变动",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 05:00:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 3,
+        "rank_change": 0,
+        "stay_duration_minutes": 450,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.04,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司发布新品",
+          "某科技最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "450分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.04)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司人事变动」与「某科技公司发布新品、某科技最新消息」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技最新消息",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 05:00:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 7,
+        "rank_change": 0,
+        "stay_duration_minutes": 390,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.09,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司人事变动",
+          "某科技公司发布新品"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "390分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.09)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技最新消息」与「某科技公司人事变动、某科技公司发布新品」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司发布新品",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 05:30:00",
+        "first_seen_time": "2026-06-19 22:00:00",
+        "peak_rank": 2,
+        "rank_change": 0,
+        "stay_duration_minutes": 480,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.12,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司人事变动",
+          "某科技最新消息"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "480分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.12)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司发布新品」与「某科技公司人事变动、某科技最新消息」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司人事变动",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 06:00:00",
+        "first_seen_time": "2026-06-19 22:30:00",
+        "peak_rank": 3,
+        "rank_change": 0,
+        "stay_duration_minutes": 450,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.04,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司发布新品"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "450分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.04)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司人事变动」与「某科技公司发布新品」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    },
+    {
+      "event": {
+        "keyword": "某科技公司发布新品",
+        "anomaly_type": "synonym_dispersion",
+        "anomaly_type_desc": "同义话题分散上榜",
+        "detected_time": "2026-06-20 06:00:00",
+        "first_seen_time": "2026-06-19 22:00:00",
+        "peak_rank": 2,
+        "rank_change": 0,
+        "stay_duration_minutes": 480,
+        "avg_sentiment": "neutral",
+        "avg_sentiment_score": -0.12,
+        "risk_level": "medium",
+        "risk_level_desc": "中风险",
+        "related_keywords": [
+          "某科技公司人事变动"
+        ],
+        "manual_note": null,
+        "monitor_target_match": true
+      },
+      "indicators": [
+        {
+          "name": "排名变化",
+          "value": "0位",
+          "description": "排名小幅上升，正常波动范围",
+          "weight": 3
+        },
+        {
+          "name": "停留时长",
+          "value": "480分钟",
+          "description": "停留超过3小时，话题热度具有持续性",
+          "weight": 2
+        },
+        {
+          "name": "相关评论倾向",
+          "value": "中性偏多 (-0.12)",
+          "description": "舆论呈中性，正反观点交织或无明显倾向",
+          "weight": 3
+        }
+      ],
+      "summary": "【中风险】检测到同义话题分散上榜：「某科技公司发布新品」与「某科技公司人事变动」同时在榜，中性偏多，可能存在分散热度规避监测的情况。",
+      "suggested_action": "持续关注，记录热度变化曲线，评估话题生命周期。"
+    }
+  ],
+  "summary": {
+    "total_anomalies": 35,
+    "high_risk_count": 1,
+    "medium_risk_count": 34,
+    "low_risk_count": 0,
+    "negative_sentiment_count": 7,
+    "with_manual_notes_count": 0,
+    "high_risk_keywords": [
+      "某科技公司"
+    ],
+    "negative_keywords": [
+      "某科技公司",
+      "某科技",
+      "某科技",
+      "某司",
+      "某司",
+      "某司",
+      "某科技公司"
+    ]
+  },
+  "follow_up_accounts": [],
+  "recheck_time": null,
+  "raw_data_count": 1450
+}
